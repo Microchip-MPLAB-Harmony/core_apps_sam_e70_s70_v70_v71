@@ -63,12 +63,12 @@
 
 
 /*** Macros for SWITCH0 pin ***/
-#define SWITCH0_Set()               (PIOA_REGS->PIO_SODR = (1<<9))
-#define SWITCH0_Clear()             (PIOA_REGS->PIO_CODR = (1<<9))
-#define SWITCH0_Toggle()            (PIOA_REGS->PIO_ODSR ^= (1<<9))
-#define SWITCH0_OutputEnable()      (PIOA_REGS->PIO_OER = (1<<9))
-#define SWITCH0_InputEnable()       (PIOA_REGS->PIO_ODR = (1<<9))
-#define SWITCH0_Get()               ((PIOA_REGS->PIO_PDSR >> 9) & 0x1)
+#define SWITCH0_Set()               (PIOA_REGS->PIO_SODR = ((uint32_t)1U<<9U))
+#define SWITCH0_Clear()             (PIOA_REGS->PIO_CODR = ((uint32_t)1U<<9U))
+#define SWITCH0_Toggle()            (PIOA_REGS->PIO_ODSR ^= ((uint32_t)1U<<9U))
+#define SWITCH0_OutputEnable()      (PIOA_REGS->PIO_OER = ((uint32_t)1U<<9U))
+#define SWITCH0_InputEnable()       (PIOA_REGS->PIO_ODR = ((uint32_t)1U<<9U))
+#define SWITCH0_Get()               ((PIOA_REGS->PIO_PDSR >> 9U) & 0x1U)
 #define SWITCH0_PIN                  PIO_PIN_PA9
 #define SWITCH0_InterruptEnable()   (PIOA_REGS->PIO_IER = (1<<9))
 #define SWITCH0_InterruptDisable()  (PIOA_REGS->PIO_IDR = (1<<9))
