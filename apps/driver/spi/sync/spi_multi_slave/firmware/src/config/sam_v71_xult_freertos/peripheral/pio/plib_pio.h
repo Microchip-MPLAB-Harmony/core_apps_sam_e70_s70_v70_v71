@@ -63,57 +63,57 @@
 
 
 /*** Macros for APP_EEPROM1_WP pin ***/
-#define APP_EEPROM1_WP_Set()               (PIOB_REGS->PIO_SODR = (1<<3))
-#define APP_EEPROM1_WP_Clear()             (PIOB_REGS->PIO_CODR = (1<<3))
-#define APP_EEPROM1_WP_Toggle()            (PIOB_REGS->PIO_ODSR ^= (1<<3))
-#define APP_EEPROM1_WP_OutputEnable()      (PIOB_REGS->PIO_OER = (1<<3))
-#define APP_EEPROM1_WP_InputEnable()       (PIOB_REGS->PIO_ODR = (1<<3))
-#define APP_EEPROM1_WP_Get()               ((PIOB_REGS->PIO_PDSR >> 3) & 0x1)
+#define APP_EEPROM1_WP_Set()               (PIOB_REGS->PIO_SODR = ((uint32_t)1U<<3U))
+#define APP_EEPROM1_WP_Clear()             (PIOB_REGS->PIO_CODR = ((uint32_t)1U<<3U))
+#define APP_EEPROM1_WP_Toggle()            (PIOB_REGS->PIO_ODSR ^= ((uint32_t)1U<<3U))
+#define APP_EEPROM1_WP_OutputEnable()      (PIOB_REGS->PIO_OER = ((uint32_t)1U<<3U))
+#define APP_EEPROM1_WP_InputEnable()       (PIOB_REGS->PIO_ODR = ((uint32_t)1U<<3U))
+#define APP_EEPROM1_WP_Get()               ((PIOB_REGS->PIO_PDSR >> 3U) & 0x1U)
 #define APP_EEPROM1_WP_PIN                  PIO_PIN_PB3
 
 /*** Macros for APP_EEPROM2_CS pin ***/
-#define APP_EEPROM2_CS_Set()               (PIOD_REGS->PIO_SODR = (1<<27))
-#define APP_EEPROM2_CS_Clear()             (PIOD_REGS->PIO_CODR = (1<<27))
-#define APP_EEPROM2_CS_Toggle()            (PIOD_REGS->PIO_ODSR ^= (1<<27))
-#define APP_EEPROM2_CS_OutputEnable()      (PIOD_REGS->PIO_OER = (1<<27))
-#define APP_EEPROM2_CS_InputEnable()       (PIOD_REGS->PIO_ODR = (1<<27))
-#define APP_EEPROM2_CS_Get()               ((PIOD_REGS->PIO_PDSR >> 27) & 0x1)
+#define APP_EEPROM2_CS_Set()               (PIOD_REGS->PIO_SODR = ((uint32_t)1U<<27U))
+#define APP_EEPROM2_CS_Clear()             (PIOD_REGS->PIO_CODR = ((uint32_t)1U<<27U))
+#define APP_EEPROM2_CS_Toggle()            (PIOD_REGS->PIO_ODSR ^= ((uint32_t)1U<<27U))
+#define APP_EEPROM2_CS_OutputEnable()      (PIOD_REGS->PIO_OER = ((uint32_t)1U<<27U))
+#define APP_EEPROM2_CS_InputEnable()       (PIOD_REGS->PIO_ODR = ((uint32_t)1U<<27U))
+#define APP_EEPROM2_CS_Get()               ((PIOD_REGS->PIO_PDSR >> 27U) & 0x1U)
 #define APP_EEPROM2_CS_PIN                  PIO_PIN_PD27
 
 /*** Macros for APP_EEPROM1_CS pin ***/
-#define APP_EEPROM1_CS_Set()               (PIOD_REGS->PIO_SODR = (1<<25))
-#define APP_EEPROM1_CS_Clear()             (PIOD_REGS->PIO_CODR = (1<<25))
-#define APP_EEPROM1_CS_Toggle()            (PIOD_REGS->PIO_ODSR ^= (1<<25))
-#define APP_EEPROM1_CS_OutputEnable()      (PIOD_REGS->PIO_OER = (1<<25))
-#define APP_EEPROM1_CS_InputEnable()       (PIOD_REGS->PIO_ODR = (1<<25))
-#define APP_EEPROM1_CS_Get()               ((PIOD_REGS->PIO_PDSR >> 25) & 0x1)
+#define APP_EEPROM1_CS_Set()               (PIOD_REGS->PIO_SODR = ((uint32_t)1U<<25U))
+#define APP_EEPROM1_CS_Clear()             (PIOD_REGS->PIO_CODR = ((uint32_t)1U<<25U))
+#define APP_EEPROM1_CS_Toggle()            (PIOD_REGS->PIO_ODSR ^= ((uint32_t)1U<<25U))
+#define APP_EEPROM1_CS_OutputEnable()      (PIOD_REGS->PIO_OER = ((uint32_t)1U<<25U))
+#define APP_EEPROM1_CS_InputEnable()       (PIOD_REGS->PIO_ODR = ((uint32_t)1U<<25U))
+#define APP_EEPROM1_CS_Get()               ((PIOD_REGS->PIO_PDSR >> 25U) & 0x1U)
 #define APP_EEPROM1_CS_PIN                  PIO_PIN_PD25
 
 /*** Macros for APP_EEPROM1_HOLD pin ***/
-#define APP_EEPROM1_HOLD_Set()               (PIOA_REGS->PIO_SODR = (1<<0))
-#define APP_EEPROM1_HOLD_Clear()             (PIOA_REGS->PIO_CODR = (1<<0))
-#define APP_EEPROM1_HOLD_Toggle()            (PIOA_REGS->PIO_ODSR ^= (1<<0))
-#define APP_EEPROM1_HOLD_OutputEnable()      (PIOA_REGS->PIO_OER = (1<<0))
-#define APP_EEPROM1_HOLD_InputEnable()       (PIOA_REGS->PIO_ODR = (1<<0))
-#define APP_EEPROM1_HOLD_Get()               ((PIOA_REGS->PIO_PDSR >> 0) & 0x1)
+#define APP_EEPROM1_HOLD_Set()               (PIOA_REGS->PIO_SODR = ((uint32_t)1U<<0U))
+#define APP_EEPROM1_HOLD_Clear()             (PIOA_REGS->PIO_CODR = ((uint32_t)1U<<0U))
+#define APP_EEPROM1_HOLD_Toggle()            (PIOA_REGS->PIO_ODSR ^= ((uint32_t)1U<<0U))
+#define APP_EEPROM1_HOLD_OutputEnable()      (PIOA_REGS->PIO_OER = ((uint32_t)1U<<0U))
+#define APP_EEPROM1_HOLD_InputEnable()       (PIOA_REGS->PIO_ODR = ((uint32_t)1U<<0U))
+#define APP_EEPROM1_HOLD_Get()               ((PIOA_REGS->PIO_PDSR >> 0U) & 0x1U)
 #define APP_EEPROM1_HOLD_PIN                  PIO_PIN_PA0
 
 /*** Macros for APP_EEPROM2_WP pin ***/
-#define APP_EEPROM2_WP_Set()               (PIOA_REGS->PIO_SODR = (1<<6))
-#define APP_EEPROM2_WP_Clear()             (PIOA_REGS->PIO_CODR = (1<<6))
-#define APP_EEPROM2_WP_Toggle()            (PIOA_REGS->PIO_ODSR ^= (1<<6))
-#define APP_EEPROM2_WP_OutputEnable()      (PIOA_REGS->PIO_OER = (1<<6))
-#define APP_EEPROM2_WP_InputEnable()       (PIOA_REGS->PIO_ODR = (1<<6))
-#define APP_EEPROM2_WP_Get()               ((PIOA_REGS->PIO_PDSR >> 6) & 0x1)
+#define APP_EEPROM2_WP_Set()               (PIOA_REGS->PIO_SODR = ((uint32_t)1U<<6U))
+#define APP_EEPROM2_WP_Clear()             (PIOA_REGS->PIO_CODR = ((uint32_t)1U<<6U))
+#define APP_EEPROM2_WP_Toggle()            (PIOA_REGS->PIO_ODSR ^= ((uint32_t)1U<<6U))
+#define APP_EEPROM2_WP_OutputEnable()      (PIOA_REGS->PIO_OER = ((uint32_t)1U<<6U))
+#define APP_EEPROM2_WP_InputEnable()       (PIOA_REGS->PIO_ODR = ((uint32_t)1U<<6U))
+#define APP_EEPROM2_WP_Get()               ((PIOA_REGS->PIO_PDSR >> 6U) & 0x1U)
 #define APP_EEPROM2_WP_PIN                  PIO_PIN_PA6
 
 /*** Macros for APP_EEPROM2_HOLD pin ***/
-#define APP_EEPROM2_HOLD_Set()               (PIOC_REGS->PIO_SODR = (1<<19))
-#define APP_EEPROM2_HOLD_Clear()             (PIOC_REGS->PIO_CODR = (1<<19))
-#define APP_EEPROM2_HOLD_Toggle()            (PIOC_REGS->PIO_ODSR ^= (1<<19))
-#define APP_EEPROM2_HOLD_OutputEnable()      (PIOC_REGS->PIO_OER = (1<<19))
-#define APP_EEPROM2_HOLD_InputEnable()       (PIOC_REGS->PIO_ODR = (1<<19))
-#define APP_EEPROM2_HOLD_Get()               ((PIOC_REGS->PIO_PDSR >> 19) & 0x1)
+#define APP_EEPROM2_HOLD_Set()               (PIOC_REGS->PIO_SODR = ((uint32_t)1U<<19U))
+#define APP_EEPROM2_HOLD_Clear()             (PIOC_REGS->PIO_CODR = ((uint32_t)1U<<19U))
+#define APP_EEPROM2_HOLD_Toggle()            (PIOC_REGS->PIO_ODSR ^= ((uint32_t)1U<<19U))
+#define APP_EEPROM2_HOLD_OutputEnable()      (PIOC_REGS->PIO_OER = ((uint32_t)1U<<19U))
+#define APP_EEPROM2_HOLD_InputEnable()       (PIOC_REGS->PIO_ODR = ((uint32_t)1U<<19U))
+#define APP_EEPROM2_HOLD_Get()               ((PIOC_REGS->PIO_PDSR >> 19U) & 0x1U)
 #define APP_EEPROM2_HOLD_PIN                  PIO_PIN_PC19
 
 
