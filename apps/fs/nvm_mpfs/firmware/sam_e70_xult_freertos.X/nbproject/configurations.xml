@@ -244,9 +244,25 @@
       <itemPath>../src/app.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles" displayName="Important Files" projectFiles="true">
+      <logicalFolder name="nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos" displayName="nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos" projectFiles="true">
+        <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/mcc-config.mc4</itemPath>
+        <logicalFolder name="components" displayName="components" projectFiles="true">
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/BSP_SAM_E70_Xplained_Ultra.yml</itemPath>
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/FreeRTOS.yml</itemPath>
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/HarmonyCore.yml</itemPath>
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/cmsis.yml</itemPath>
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/core.yml</itemPath>
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/dfp.yml</itemPath>
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/drv_memory.yml</itemPath>
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/drv_memory_0.yml</itemPath>
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/efc.yml</itemPath>
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/sys_fs.yml</itemPath>
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/sys_time.yml</itemPath>
+          <itemPath>nvm_mpfs_sam_e70_xult_freertos_sam_e70_xult_freertos/components/tc0.yml</itemPath>
+        </logicalFolder>
+      </logicalFolder>
       <itemPath>Makefile</itemPath>
       <itemPath>../src/config/sam_e70_xult_freertos/harmony-manifest-success.yml</itemPath>
-      <itemPath>nvm_mpfs_sam_e70_xult_freertos.mc3</itemPath>
       <itemPath>../src/config/sam_e70_xult_freertos/pin_configurations.csv</itemPath>
     </logicalFolder>
     <logicalFolder name="LinkerScript" displayName="Linker Files" projectFiles="true">
@@ -366,7 +382,7 @@
         <targetPluginBoard/>
         <platformTool>EdbgTool</platformTool>
         <languageToolchain>XC32</languageToolchain>
-        <languageToolchainVersion>4.45</languageToolchainVersion>
+        <languageToolchainVersion>4.60</languageToolchainVersion>
         <platform>3</platform>
       </toolsSet>
       <packs>
