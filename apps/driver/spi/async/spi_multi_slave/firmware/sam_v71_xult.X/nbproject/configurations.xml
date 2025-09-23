@@ -207,9 +207,22 @@
       <itemPath>../src/app_monitor.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles" displayName="Important Files" projectFiles="true">
+      <logicalFolder name="async_spi_multi_slave_sam_v71_xult_sam_v71_xult" displayName="async_spi_multi_slave_sam_v71_xult_sam_v71_xult" projectFiles="true">
+        <itemPath>async_spi_multi_slave_sam_v71_xult_sam_v71_xult/mcc-config.mc4</itemPath>
+        <logicalFolder name="components" displayName="components" projectFiles="true">
+          <itemPath>async_spi_multi_slave_sam_v71_xult_sam_v71_xult/components/BSP_SAM_V71_Xplained_Ultra.yml</itemPath>
+          <itemPath>async_spi_multi_slave_sam_v71_xult_sam_v71_xult/components/HarmonyCore.yml</itemPath>
+          <itemPath>async_spi_multi_slave_sam_v71_xult_sam_v71_xult/components/cmsis.yml</itemPath>
+          <itemPath>async_spi_multi_slave_sam_v71_xult_sam_v71_xult/components/core.yml</itemPath>
+          <itemPath>async_spi_multi_slave_sam_v71_xult_sam_v71_xult/components/dfp.yml</itemPath>
+          <itemPath>async_spi_multi_slave_sam_v71_xult_sam_v71_xult/components/drv_spi.yml</itemPath>
+          <itemPath>async_spi_multi_slave_sam_v71_xult_sam_v71_xult/components/drv_spi_0.yml</itemPath>
+          <itemPath>async_spi_multi_slave_sam_v71_xult_sam_v71_xult/components/efc.yml</itemPath>
+          <itemPath>async_spi_multi_slave_sam_v71_xult_sam_v71_xult/components/spi0.yml</itemPath>
+        </logicalFolder>
+      </logicalFolder>
       <itemPath>Makefile</itemPath>
       <itemPath>../src/config/sam_v71_xult/harmony-manifest-success.yml</itemPath>
-      <itemPath>async_spi_multi_slave_sam_v71_xult.mc3</itemPath>
       <itemPath>../src/config/sam_v71_xult/pin_configurations.csv</itemPath>
     </logicalFolder>
     <logicalFolder name="LinkerScript" displayName="Linker Files" projectFiles="true">
@@ -294,7 +307,7 @@
         <targetPluginBoard/>
         <platformTool>EdbgTool</platformTool>
         <languageToolchain>XC32</languageToolchain>
-        <languageToolchainVersion>4.45</languageToolchainVersion>
+        <languageToolchainVersion>4.60</languageToolchainVersion>
         <platform>3</platform>
       </toolsSet>
       <packs>
