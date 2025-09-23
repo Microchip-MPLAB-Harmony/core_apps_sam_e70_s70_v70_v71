@@ -1,0 +1,91 @@
+configVersion: 1.0.0
+componentName: hsmci
+coreVersion: 5.8.2
+device: ATSAMV71Q21B
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: hsmci
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: CMSIS_5
+  type: package
+  version: 5.9.0
+- dependencyPackage: ''
+  name: FreeRTOS-Kernel
+  type: package
+  version: V11.1.0
+- dependencyPackage: ''
+  name: bsp
+  type: package
+  version: v3.23.0
+- dependencyPackage: ''
+  name: core
+  type: package
+  version: v3.15.5
+- dependencyPackage: ''
+  name: csp
+  type: package
+  version: v3.23.0
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: HSMCI_SDHC
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: drv_sdmmc_0
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: drv_sdmmc_SDHC_dependency
+            type: String
+          type: Attributes
+        type: DirectCapability
+      type: Attachments
+    type: hsmci
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: hsmci
+          x: '279'
+          y: '197'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    HSMCI_CLK:
+      attributes:
+        id: HSMCI_CLK
+      children:
+      - children:
+        - attributes:
+            id: hsmci
+            value: '150000000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    HSMCI_DMA:
+      attributes:
+        id: HSMCI_DMA
+      children:
+      - children:
+        - attributes:
+            id: hsmci
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+  userData: {}
