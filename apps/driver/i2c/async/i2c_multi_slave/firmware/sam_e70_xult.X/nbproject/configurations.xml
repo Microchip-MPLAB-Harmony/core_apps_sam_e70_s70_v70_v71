@@ -208,9 +208,27 @@
       <itemPath>../src/app_i2c_temp_sensor.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles" displayName="Important Files" projectFiles="true">
+      <logicalFolder name="async_i2c_multi_slave_sam_e70_xult_sam_e70_xult" displayName="async_i2c_multi_slave_sam_e70_xult_sam_e70_xult" projectFiles="true">
+        <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/mcc-config.mc4</itemPath>
+        <logicalFolder name="components" displayName="components" projectFiles="true">
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/BSP_SAM_E70_Xplained_Ultra.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/HarmonyCore.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/cmsis.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/core.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/dfp.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/drv_i2c.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/drv_i2c_0.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/efc.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/sys_console.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/sys_console_0.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/sys_time.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/tc0.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/twihs0.yml</itemPath>
+          <itemPath>async_i2c_multi_slave_sam_e70_xult_sam_e70_xult/components/usart1.yml</itemPath>
+        </logicalFolder>
+      </logicalFolder>
       <itemPath>Makefile</itemPath>
       <itemPath>../src/config/sam_e70_xult/harmony-manifest-success.yml</itemPath>
-      <itemPath>async_i2c_multi_slave_sam_e70_xult.mc3</itemPath>
       <itemPath>../src/config/sam_e70_xult/pin_configurations.csv</itemPath>
     </logicalFolder>
     <logicalFolder name="LinkerScript" displayName="Linker Files" projectFiles="true">
@@ -305,7 +323,7 @@
         <targetPluginBoard/>
         <platformTool>EdbgTool</platformTool>
         <languageToolchain>XC32</languageToolchain>
-        <languageToolchainVersion>4.45</languageToolchainVersion>
+        <languageToolchainVersion>4.60</languageToolchainVersion>
         <platform>3</platform>
       </toolsSet>
       <packs>
