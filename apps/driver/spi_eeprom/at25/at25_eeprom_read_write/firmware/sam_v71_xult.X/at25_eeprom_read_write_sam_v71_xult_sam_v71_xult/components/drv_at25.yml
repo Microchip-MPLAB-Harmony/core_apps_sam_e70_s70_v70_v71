@@ -1,0 +1,117 @@
+configVersion: 1.0.0
+componentName: drv_at25
+coreVersion: 5.8.2
+device: ATSAMV71Q21B
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: drv_at25
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: CMSIS_5
+  type: package
+  version: 5.9.0
+- dependencyPackage: ''
+  name: bsp
+  type: package
+  version: v3.23.0
+- dependencyPackage: ''
+  name: core
+  type: package
+  version: v3.15.5
+- dependencyPackage: ''
+  name: csp
+  type: package
+  version: v3.23.0
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: drv_at25_SPI_dependency
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: spi0
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: SPI0_SPI
+            type: String
+          type: Attributes
+        type: DirectDependency
+      type: Attachments
+    type: drv_at25
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: drv_at25
+          x: '223'
+          y: '179'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    DRV_AT25_CHIP_SELECT_PIN:
+      attributes:
+        id: DRV_AT25_CHIP_SELECT_PIN
+      children:
+      - children:
+        - attributes:
+            value: '101'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DRV_AT25_HOLD_PIN:
+      attributes:
+        id: DRV_AT25_HOLD_PIN
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DRV_AT25_PLIB:
+      attributes:
+        id: DRV_AT25_PLIB
+      children:
+      - children:
+        - attributes:
+            id: drv_at25
+            value: SPI0
+          type: Dynamic
+        type: Values
+      type: String
+    DRV_AT25_WRITE_PROTECT_PIN:
+      attributes:
+        id: DRV_AT25_WRITE_PROTECT_PIN
+      children:
+      - children:
+        - attributes:
+            value: '35'
+          type: User
+        type: Values
+      type: KeyValueSet
+    INTERRUPT_ENABLE:
+      attributes:
+        id: INTERRUPT_ENABLE
+      children:
+      - children:
+        - attributes:
+            id: drv_at25
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+  userData: {}
