@@ -37,7 +37,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_v71_xult_freertos\configuration.h
   hash: 589568779758f7116265c5b4a5f0c36027c5747cd6bd0a8799d6ea0323019131
 - file: ..\src\config\sam_v71_xult_freertos\definitions.h
-  hash: 24c9a0f71a78718a3ad8ffaf996c20b7bc9c23626638714756fb0a1460f9afcf
+  hash: 830a927be2b5ded39ae48f6d3ce483518ab9a94d993396c676daa8c8fb938cd7
 - file: ..\src\config\sam_v71_xult_freertos\device.h
   hash: 2aecc75fe5031c595e00fd7fbe03793d1b9d34f12c8ae0b1fb8a8ade158a2071
 - file: ..\src\config\sam_v71_xult_freertos\device_cache.h
@@ -61,7 +61,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_v71_xult_freertos\freertos_hooks.c
   hash: c97b8f92ad60ff513a27ac7a27b3c6824b75005eb8f7b85fe5ae18deaf568c4e
 - file: ..\src\config\sam_v71_xult_freertos\initialization.c
-  hash: edbe4d224e8580615c7ba0db671be282da0d103258246a448616bb03e2f9b7cc
+  hash: 5cdff9aaa9ce338567ecd8faeeee2201177fc4ed67e503ac615175c826d6e434
 - file: ..\src\config\sam_v71_xult_freertos\interrupts.c
   hash: db3571c11f6ad3e7dcf1be1a54129867df9fd4debf491210a926497731c5f97b
 - file: ..\src\config\sam_v71_xult_freertos\interrupts.h

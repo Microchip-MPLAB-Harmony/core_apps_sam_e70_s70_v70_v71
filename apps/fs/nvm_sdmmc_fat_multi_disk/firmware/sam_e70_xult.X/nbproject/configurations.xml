@@ -15,11 +15,13 @@
               <itemPath>../src/config/sam_e70_xult/driver/memory/drv_memory.h</itemPath>
               <itemPath>../src/config/sam_e70_xult/driver/memory/drv_memory_definitions.h</itemPath>
               <itemPath>../src/config/sam_e70_xult/driver/memory/drv_memory_efc.h</itemPath>
+              <itemPath>../src/config/sam_e70_xult/driver/memory/src/drv_memory_file_system.h</itemPath>
             </logicalFolder>
             <logicalFolder name="f2" displayName="sdmmc" projectFiles="true">
               <itemPath>../src/config/sam_e70_xult/driver/sdmmc/drv_sdmmc.h</itemPath>
               <itemPath>../src/config/sam_e70_xult/driver/sdmmc/src/drv_sdmmc_local.h</itemPath>
               <itemPath>../src/config/sam_e70_xult/driver/sdmmc/drv_sdmmc_definitions.h</itemPath>
+              <itemPath>../src/config/sam_e70_xult/driver/sdmmc/src/drv_sdmmc_file_system.h</itemPath>
             </logicalFolder>
             <itemPath>../src/config/sam_e70_xult/driver/driver.h</itemPath>
             <itemPath>../src/config/sam_e70_xult/driver/driver_common.h</itemPath>
@@ -146,6 +148,7 @@
             <itemPath>../src/packs/ATSAME70Q21B_DFP/component/utmi.h</itemPath>
             <itemPath>../src/packs/ATSAME70Q21B_DFP/component/wdt.h</itemPath>
             <itemPath>../src/packs/ATSAME70Q21B_DFP/component/xdmac.h</itemPath>
+            <itemPath>../src/packs/ATSAME70Q21B_DFP/component/fuses.h</itemPath>
           </logicalFolder>
           <logicalFolder name="f2" displayName="instance" projectFiles="true">
             <itemPath>../src/packs/ATSAME70Q21B_DFP/instance/acc.h</itemPath>
@@ -204,6 +207,7 @@
             <itemPath>../src/packs/ATSAME70Q21B_DFP/instance/utmi.h</itemPath>
             <itemPath>../src/packs/ATSAME70Q21B_DFP/instance/wdt.h</itemPath>
             <itemPath>../src/packs/ATSAME70Q21B_DFP/instance/xdmac.h</itemPath>
+            <itemPath>../src/packs/ATSAME70Q21B_DFP/instance/fuses.h</itemPath>
           </logicalFolder>
           <logicalFolder name="f3" displayName="pio" projectFiles="true">
             <itemPath>../src/packs/ATSAME70Q21B_DFP/pio/same70q21b.h</itemPath>
@@ -257,7 +261,7 @@
         <itemPath>nvm_sdmmc_fat_multi_disk_sam_e70_xult_sam_e70_xult/mcc-config.mc4</itemPath>
       </logicalFolder>
       <itemPath>Makefile</itemPath>
-      <itemPath>../src/config/sam_e70_xult/harmony-manifest-success.yml</itemPath>
+      <itemPath>../src/config/sam_e70_xult/pin_configurations.csv</itemPath>
     </logicalFolder>
     <logicalFolder name="LinkerScript"
                    displayName="Linker Files"
@@ -372,7 +376,7 @@
       </toolsSet>
       <packs>
         <pack name="SAME70_DFP" vendor="Microchip" version="4.11.257"/>
-        <pack name="CMSIS" vendor="ARM" version="5.4.0"/>
+        <pack name="CMSIS" vendor="ARM" version="5.9.0"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>

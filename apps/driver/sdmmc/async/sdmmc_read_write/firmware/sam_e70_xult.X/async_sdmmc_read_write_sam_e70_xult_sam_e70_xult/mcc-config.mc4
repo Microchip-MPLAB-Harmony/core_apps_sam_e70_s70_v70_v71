@@ -30,7 +30,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_e70_xult\configuration.h
   hash: c74bd02e42899d0892f8a13ac63bd50823a9d4895a73900c65789bb860278728
 - file: ..\src\config\sam_e70_xult\definitions.h
-  hash: 827cae97bb552cae3dd6a582efa412ea00d94289e3ca8c2fe5a7e0ab57ce5450
+  hash: 10133e75f5762f24b109991cd4d6b4e3cb162fc2c56258f6d480b7d2c6aab651
 - file: ..\src\config\sam_e70_xult\device.h
   hash: 20dfb84db53f624d3d222de5c7063708d1393bbfe5dfa2ead18ae753ceb5988f
 - file: ..\src\config\sam_e70_xult\device_cache.h

@@ -33,7 +33,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_e70_xult_freertos\configuration.h
   hash: b7b9d7ae5db3f91cb34cdb0a92900d4153b8ef12a4ff05b760b525a2ea8b7893
 - file: ..\src\config\sam_e70_xult_freertos\definitions.h
-  hash: f9cb7f588e2a13d0d3636c2464737c906a9bce8b1e4c4707a140d18c0f354934
+  hash: c4118306878bf63c0500a13c5da2db039cc030da52bfa92170aa4a1834457977
 - file: ..\src\config\sam_e70_xult_freertos\device.h
   hash: 20dfb84db53f624d3d222de5c7063708d1393bbfe5dfa2ead18ae753ceb5988f
 - file: ..\src\config\sam_e70_xult_freertos\device_cache.h

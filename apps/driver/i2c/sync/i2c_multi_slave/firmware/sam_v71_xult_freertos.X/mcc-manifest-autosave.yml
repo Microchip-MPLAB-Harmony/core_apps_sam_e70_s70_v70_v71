@@ -2,8 +2,8 @@
 
 manifest_file_version: 1.0.0
 project: sync_i2c_multi_slave_sam_v71_xult_freertos
-creation_date: 2025-09-23T09:31:43.137+00:00[UTC]
-operating_system: Windows 10
+creation_date: 2025-11-25T11:42:57.525+00:00[UTC]
+operating_system: Windows 11
 mcc_mode: IDE
 mcc_mode_version: v6.25
 device_name: ATSAMV71Q21B

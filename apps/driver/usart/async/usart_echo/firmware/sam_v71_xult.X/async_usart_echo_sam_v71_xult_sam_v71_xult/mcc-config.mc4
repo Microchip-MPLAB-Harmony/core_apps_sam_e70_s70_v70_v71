@@ -28,7 +28,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_v71_xult\configuration.h
   hash: c02d6075e3d55a188d3de34f7252b6a19e34b2ef2cb4cae10f31009d4bddb301
 - file: ..\src\config\sam_v71_xult\definitions.h
-  hash: 6a7de95a5803c42efd00dd2130dd995e7f452d6061f4343fd495649915fad7a9
+  hash: b8395f7ffdced292c531b785f5d5f47cba585f4df9a003bd366a5f12efae9b22
 - file: ..\src\config\sam_v71_xult\device.h
   hash: 2aecc75fe5031c595e00fd7fbe03793d1b9d34f12c8ae0b1fb8a8ade158a2071
 - file: ..\src\config\sam_v71_xult\device_cache.h
@@ -50,7 +50,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_v71_xult\exceptions.c
   hash: a565e8d25d218b3e1069267ae9cc317161d062683a27c64e3cb454757bb82fd9
 - file: ..\src\config\sam_v71_xult\initialization.c
-  hash: 6d1d58b6fa7a234c283df7e7dd91bf7309eb273199688b02b1309e2e8a868173
+  hash: 8c8dc062db9c203f735219c4105becfebb3b8326897aa1e8a592b66056590540
 - file: ..\src\config\sam_v71_xult\interrupts.c
   hash: a44068fece88851ca211a4699a4940e7bfd67017e09189a097605ffb7e32f50c
 - file: ..\src\config\sam_v71_xult\interrupts.h

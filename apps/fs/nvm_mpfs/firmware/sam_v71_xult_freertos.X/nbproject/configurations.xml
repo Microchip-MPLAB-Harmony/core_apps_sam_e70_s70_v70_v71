@@ -17,6 +17,7 @@
               <itemPath>../src/config/sam_v71_xult_freertos/driver/memory/drv_memory_definitions.h</itemPath>
               <itemPath>../src/config/sam_v71_xult_freertos/driver/memory/drv_memory_efc.h</itemPath>
               <itemPath>../src/config/sam_v71_xult_freertos/driver/memory/src/drv_memory_local.h</itemPath>
+              <itemPath>../src/config/sam_v71_xult_freertos/driver/memory/src/drv_memory_file_system.h</itemPath>
             </logicalFolder>
             <itemPath>../src/config/sam_v71_xult_freertos/driver/driver.h</itemPath>
             <itemPath>../src/config/sam_v71_xult_freertos/driver/driver_common.h</itemPath>
@@ -272,7 +273,6 @@
         <itemPath>nvm_mpfs_sam_v71_xult_freertos_sam_v71_xult_freertos/mcc-config.mc4</itemPath>
       </logicalFolder>
       <itemPath>Makefile</itemPath>
-      <itemPath>../src/config/sam_v71_xult_freertos/harmony-manifest-success.yml</itemPath>
       <itemPath>../src/config/sam_v71_xult_freertos/pin_configurations.csv</itemPath>
     </logicalFolder>
     <logicalFolder name="LinkerScript"
@@ -404,7 +404,7 @@
         <platform>3</platform>
       </toolsSet>
       <packs>
-        <pack name="CMSIS" vendor="ARM" version="5.4.0"/>
+        <pack name="CMSIS" vendor="ARM" version="5.9.0"/>
         <pack name="SAMV71_DFP" vendor="Microchip" version="4.10.230"/>
       </packs>
       <ScriptingSettings>

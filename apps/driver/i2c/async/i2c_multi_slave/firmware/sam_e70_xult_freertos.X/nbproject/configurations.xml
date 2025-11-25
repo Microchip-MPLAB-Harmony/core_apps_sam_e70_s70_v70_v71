@@ -270,7 +270,6 @@
         <itemPath>async_i2c_multi_slave_sam_e70_xult_freertos_sam_e70_xult_freertos/mcc-config.mc4</itemPath>
       </logicalFolder>
       <itemPath>Makefile</itemPath>
-      <itemPath>../src/config/sam_e70_xult_freertos/harmony-manifest-success.yml</itemPath>
       <itemPath>../src/config/sam_e70_xult_freertos/pin_configurations.csv</itemPath>
     </logicalFolder>
     <logicalFolder name="LinkerScript"
@@ -406,7 +405,7 @@
         <platform>3</platform>
       </toolsSet>
       <packs>
-        <pack name="CMSIS" vendor="ARM" version="5.4.0"/>
+        <pack name="CMSIS" vendor="ARM" version="5.9.0"/>
         <pack name="SAME70_DFP" vendor="Microchip" version="4.11.257"/>
       </packs>
       <ScriptingSettings>

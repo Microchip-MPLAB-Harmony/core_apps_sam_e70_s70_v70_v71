@@ -258,7 +258,6 @@
         <itemPath>sync_usart_multi_instance_sam_e70_xult_freertos_sam_e70_xult_freertos/mcc-config.mc4</itemPath>
       </logicalFolder>
       <itemPath>Makefile</itemPath>
-      <itemPath>../src/config/sam_e70_xult_freertos/harmony-manifest-success.yml</itemPath>
       <itemPath>../src/config/sam_e70_xult_freertos/pin_configurations.csv</itemPath>
     </logicalFolder>
     <logicalFolder name="LinkerScript"
@@ -384,7 +383,7 @@
       </toolsSet>
       <packs>
         <pack name="SAME70_DFP" vendor="Microchip" version="4.11.257"/>
-        <pack name="CMSIS" vendor="ARM" version="5.4.0"/>
+        <pack name="CMSIS" vendor="ARM" version="5.9.0"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>

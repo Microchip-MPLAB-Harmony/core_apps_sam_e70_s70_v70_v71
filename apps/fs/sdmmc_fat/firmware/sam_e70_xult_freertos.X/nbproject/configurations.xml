@@ -16,6 +16,7 @@
               <itemPath>../src/config/sam_e70_xult_freertos/driver/sdmmc/drv_sdmmc.h</itemPath>
               <itemPath>../src/config/sam_e70_xult_freertos/driver/sdmmc/src/drv_sdmmc_local.h</itemPath>
               <itemPath>../src/config/sam_e70_xult_freertos/driver/sdmmc/drv_sdmmc_definitions.h</itemPath>
+              <itemPath>../src/config/sam_e70_xult_freertos/driver/sdmmc/src/drv_sdmmc_file_system.h</itemPath>
             </logicalFolder>
             <itemPath>../src/config/sam_e70_xult_freertos/driver/driver.h</itemPath>
             <itemPath>../src/config/sam_e70_xult_freertos/driver/driver_common.h</itemPath>
@@ -280,7 +281,6 @@
         <itemPath>sdmmc_fat_sam_e70_xult_freertos_sam_e70_xult_freertos/mcc-config.mc4</itemPath>
       </logicalFolder>
       <itemPath>Makefile</itemPath>
-      <itemPath>../src/config/sam_e70_xult_freertos/harmony-manifest-success.yml</itemPath>
       <itemPath>../src/config/sam_e70_xult_freertos/pin_configurations.csv</itemPath>
     </logicalFolder>
     <logicalFolder name="LinkerScript"
@@ -421,7 +421,7 @@
       </toolsSet>
       <packs>
         <pack name="SAME70_DFP" vendor="Microchip" version="4.11.257"/>
-        <pack name="CMSIS" vendor="ARM" version="5.4.0"/>
+        <pack name="CMSIS" vendor="ARM" version="5.9.0"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>

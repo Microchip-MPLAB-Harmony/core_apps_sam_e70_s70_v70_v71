@@ -17,6 +17,7 @@
               <itemPath>../src/config/sam_e70_xult_freertos/driver/memory/drv_memory.h</itemPath>
               <itemPath>../src/config/sam_e70_xult_freertos/driver/memory/drv_memory_definitions.h</itemPath>
               <itemPath>../src/config/sam_e70_xult_freertos/driver/memory/drv_memory_efc.h</itemPath>
+              <itemPath>../src/config/sam_e70_xult_freertos/driver/memory/src/drv_memory_file_system.h</itemPath>
             </logicalFolder>
             <logicalFolder name="f2" displayName="sst26" projectFiles="true">
               <itemPath>../src/config/sam_e70_xult_freertos/driver/sst26/drv_sst26.h</itemPath>
@@ -291,7 +292,6 @@
         <itemPath>nvm_sqi_fat_sam_e70_xult_freertos_sam_e70_xult_freertos/mcc-config.mc4</itemPath>
       </logicalFolder>
       <itemPath>Makefile</itemPath>
-      <itemPath>../src/config/sam_e70_xult_freertos/harmony-manifest-success.yml</itemPath>
       <itemPath>../src/config/sam_e70_xult_freertos/pin_configurations.csv</itemPath>
     </logicalFolder>
     <logicalFolder name="LinkerScript"
@@ -439,7 +439,7 @@
       </toolsSet>
       <packs>
         <pack name="SAME70_DFP" vendor="Microchip" version="4.11.257"/>
-        <pack name="CMSIS" vendor="ARM" version="5.4.0"/>
+        <pack name="CMSIS" vendor="ARM" version="5.9.0"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>

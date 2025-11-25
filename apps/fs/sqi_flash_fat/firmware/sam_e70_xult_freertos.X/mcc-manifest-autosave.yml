@@ -2,8 +2,8 @@
 
 manifest_file_version: 1.0.0
 project: sqi_flash_fat_sam_e70_xult_freertos
-creation_date: 2025-09-23T09:30:27.460+00:00[UTC]
-operating_system: Windows 10
+creation_date: 2025-11-25T11:07:11.382+00:00[UTC]
+operating_system: Windows 11
 mcc_mode: IDE
 mcc_mode_version: v6.25
 device_name: ATSAME70Q21B

@@ -25,7 +25,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_v71_xult\configuration.h
   hash: 321175fed312776d5e0da9d63da1fca0673933ab0298c1d9a4aeb32cf5873639
 - file: ..\src\config\sam_v71_xult\definitions.h
-  hash: a6b53e409ac2a69e0e184cda3b1fdbab7ab9cae474b06a79199ffb2b31b2b270
+  hash: c22ec0cd5b065a503b4299328cf2d369c597bd07781f98761df9034e89170cd5
 - file: ..\src\config\sam_v71_xult\device.h
   hash: 2aecc75fe5031c595e00fd7fbe03793d1b9d34f12c8ae0b1fb8a8ade158a2071
 - file: ..\src\config\sam_v71_xult\device_cache.h

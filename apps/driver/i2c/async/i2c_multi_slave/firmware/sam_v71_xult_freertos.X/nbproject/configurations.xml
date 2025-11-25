@@ -272,7 +272,6 @@
         <itemPath>async_i2c_multi_slave_sam_v71_xult_freertos_sam_v71_xult_freertos/mcc-config.mc4</itemPath>
       </logicalFolder>
       <itemPath>Makefile</itemPath>
-      <itemPath>../src/config/sam_v71_xult_freertos/harmony-manifest-success.yml</itemPath>
       <itemPath>../src/config/sam_v71_xult_freertos/pin_configurations.csv</itemPath>
     </logicalFolder>
     <logicalFolder name="LinkerScript"
@@ -409,7 +408,7 @@
       </toolsSet>
       <packs>
         <pack name="SAMV71_DFP" vendor="Microchip" version="4.10.230"/>
-        <pack name="CMSIS" vendor="ARM" version="5.4.0"/>
+        <pack name="CMSIS" vendor="ARM" version="5.9.0"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>

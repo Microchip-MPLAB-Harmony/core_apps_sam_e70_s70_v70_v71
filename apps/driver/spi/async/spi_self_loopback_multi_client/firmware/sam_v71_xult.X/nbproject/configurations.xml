@@ -224,7 +224,6 @@
         <itemPath>async_spi_self_loopback_multi_client_sam_v71_xult_sam_v71_xult/mcc-config.mc4</itemPath>
       </logicalFolder>
       <itemPath>Makefile</itemPath>
-      <itemPath>../src/config/sam_v71_xult/harmony-manifest-success.yml</itemPath>
       <itemPath>../src/config/sam_v71_xult/pin_configurations.csv</itemPath>
     </logicalFolder>
     <logicalFolder name="LinkerScript"
@@ -315,7 +314,7 @@
       </toolsSet>
       <packs>
         <pack name="SAMV71_DFP" vendor="Microchip" version="4.10.230"/>
-        <pack name="CMSIS" vendor="ARM" version="5.4.0"/>
+        <pack name="CMSIS" vendor="ARM" version="5.9.0"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>
