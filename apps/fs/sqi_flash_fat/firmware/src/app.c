@@ -186,7 +186,7 @@ void APP_Initialize ( void )
 #if SYS_FS_AUTOMOUNT_ENABLE
     appData.state = APP_MOUNT_WAIT;
 
-    SYS_FS_EventHandlerSet(APP_SysFSEventHandler,(uintptr_t)NULL);
+    SYS_FS_EventHandlerSet((const void *)APP_SysFSEventHandler,(uintptr_t)NULL);
 #else
     appData.state = APP_MOUNT_DISK;
 #endif
