@@ -173,7 +173,7 @@ void APP_SST26_Tasks ( void )
 
             if (DRV_HANDLE_INVALID != appSST26Data.memoryHandle)
             {
-                DRV_MEMORY_TransferHandlerSet(appSST26Data.memoryHandle, appTransferHandler, (uintptr_t)&appSST26Data);
+                DRV_MEMORY_TransferHandlerSet(appSST26Data.memoryHandle, (const void *)appTransferHandler, (uintptr_t)&appSST26Data);
                 appSST26Data.state = APP_SST26_STATE_ERASE_FLASH;
             }
             else

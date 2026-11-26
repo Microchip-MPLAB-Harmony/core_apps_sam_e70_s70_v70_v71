@@ -173,7 +173,7 @@ void APP_NVM_Tasks ( void )
 
             if (DRV_HANDLE_INVALID != appNvmData.memoryHandle)
             {
-                DRV_MEMORY_TransferHandlerSet(appNvmData.memoryHandle, appNvmTransferHandler, (uintptr_t)&appNvmData);
+                DRV_MEMORY_TransferHandlerSet(appNvmData.memoryHandle, (const void *)appNvmTransferHandler, (uintptr_t)&appNvmData);
                 appNvmData.state = APP_NVM_STATE_ERASE_FLASH;
             }
             else
