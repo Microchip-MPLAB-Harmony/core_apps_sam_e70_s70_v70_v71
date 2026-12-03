@@ -3,6 +3,29 @@
 
 # Microchip MPLAB® Harmony 3 Release Notes
 
+## Harmony 3 driver and system service application examples for SAM E70/S70/V70/V71 family v3.6.2
+
+### Development kit and demo application support
+
+Following table provides number of driver and system service examples available for different development kits.
+
+| Development Kits  | MPLAB X applications |
+|:-----------------:|:-------------------:|
+| [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) | 56 |
+| [SAM V71 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/atsamv71-xult) | 30 |
+
+### New Features
+
+- None
+
+### Bug fixes
+
+- Updated demos driver and fs for IAR compatibility.
+
+### Known Issues
+
+- None
+
 ## Harmony 3 driver and system service application examples for SAM E70/S70/V70/V71 family v3.6.1
 
 ### Development kit and demo application support
