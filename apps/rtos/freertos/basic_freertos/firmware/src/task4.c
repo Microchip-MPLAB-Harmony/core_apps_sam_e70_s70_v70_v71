@@ -168,7 +168,7 @@ void TASK4_Tasks ( void )
             USART1_Write((uint8_t*)"                                Tsk4-P4 <-\r\n", 44);
             xSemaphoreGive(uartMutexLock);
 
-            /* Work done by task3 for 10 ticks */
+            /* Work done by task4 for 10 ticks */
             timeNow = xTaskGetTickCount();
             while ((xTaskGetTickCount() - timeNow) < 10);
 
